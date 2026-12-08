@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Velvet Ritual &amp; Hair Quiz — HERB VELVET HAIR OIL</title>
+  <meta name="description" content="Discover how to apply Herb Velvet Hair Oil for your unique texture, take our Hair Type Quiz, and explore ritual FAQs." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="bg-ivory-100 text-ink-900">
+
+  <div class="bg-velvet-950 text-ivory-100 text-[11px] tracking-[0.2em] uppercase py-2.5 px-4 text-center border-b border-amber-gold/20">
+    Complimentary Express Shipping Over $75 &nbsp;•&nbsp; Small-Batch 72-Hour Botanical Infusion
+  </div>
+
+  <!-- Navigation -->
+  <header id="hv-navbar" class="nav-glass sticky top-0 z-50 bg-velvet-900/95 text-ivory-100 border-b border-white/10">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
+      <a href="index.html" class="group flex items-center gap-3">
+        <span class="flex h-10 w-10 items-center justify-center rounded-full border border-amber-gold/50 bg-velvet-800 font-serif text-xl font-semibold text-amber-gold transition group-hover:border-amber-gold">HV</span>
+        <div>
+          <span class="block font-serif text-xl font-semibold tracking-[0.14em] text-ivory-50 leading-none">HERB VELVET</span>
+          <span class="block text-[9px] uppercase tracking-[0.3em] text-amber-light mt-1">Botanical Hair Oil</span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-8 text-xs font-medium uppercase tracking-[0.16em] text-ivory-200">
+        <a href="index.html" class="nav-link-hover hover:text-amber-light transition">Home</a>
+        <a href="shop.html" class="nav-link-hover hover:text-amber-light transition">Shop</a>
+        <a href="ingredients.html" class="nav-link-hover hover:text-amber-light transition">Botanicals</a>
+        <a href="ritual.html" class="nav-link-hover active text-amber-light">The Ritual</a>
+        <a href="story.html" class="nav-link-hover hover:text-amber-light transition">Our Story</a>
+        <a href="contact.html" class="nav-link-hover hover:text-amber-light transition">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="#hair-quiz" class="hidden sm:inline-flex items-center rounded-full border border-amber-gold/40 px-4 py-2 text-[11px] font-semibold uppercase tracking-[0.14em] text-amber-light transition hover:bg-amber-gold hover:text-velvet-900">
+          Hair Quiz
+        </a>
+        <button data-open-cart aria-label="Open shopping bag" class="relative flex items-center gap-2 rounded-full bg-velvet-800 px-4 py-2 text-xs font-semibold uppercase tracking-[0.12em] text-ivory-100 border border-white/15 transition hover:border-amber-gold">
+          <svg class="h-4 w-4 text-amber-light" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+          <span class="hidden sm:inline">Bag</span>
+          <span data-cart-count class="hidden flex h-5 w-5 items-center justify-center rounded-full bg-amber-gold text-[10px] font-bold text-velvet-950">0</span>
+        </button>
+        <button id="hv-mobile-toggle" aria-label="Open menu" class="lg:hidden flex h-10 w-10 items-center justify-center rounded-full border border-white/15 text-ivory-100">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="hv-mobile-menu" class="fixed inset-0 z-[75] hidden opacity-0 transition-opacity duration-300 bg-velvet-950/95 backdrop-blur-lg flex flex-col justify-between p-8 text-ivory-100">
+    <div class="flex items-center justify-between">
+      <span class="font-serif text-2xl tracking-[0.16em] text-amber-light">HERB VELVET</span>
+      <button id="hv-mobile-close" aria-label="Close menu" class="flex h-10 w-10 items-center justify-center rounded-full border border-white/20">
+        <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <nav class="flex flex-col gap-6 font-serif text-3xl">
+      <a href="index.html" class="hover:text-amber-light transition">Home</a>
+      <a href="shop.html" class="hover:text-amber-light transition">Shop Elixirs</a>
+      <a href="ingredients.html" class="hover:text-amber-light transition">21 Botanicals</a>
+      <a href="ritual.html" class="text-amber-light">The Velvet Ritual</a>
+      <a href="story.html" class="hover:text-amber-light transition">Our Story</a>
+      <a href="contact.html" class="hover:text-amber-light transition">Contact &amp; Stockists</a>
+    </nav>
+    <div class="border-t border-white/15 pt-6 text-xs text-ivory-200/70">
+      100% Cold-Infused Herbal Care • Zero Mineral Oils • Zero Silicones
+    </div>
+  </div>
+
+  <!-- Ritual Hero -->
+  <section class="bg-velvet-900 text-ivory-100 py-16 lg:py-24 relative overflow-hidden velvet-grain">
+    <div class="mx-auto max-w-7xl px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
+      <div class="lg:col-span-6 space-y-5">
+        <p class="text-xs font-bold uppercase tracking-[0.25em] text-amber-light">How To Oil With Intention</p>
+        <h1 class="font-serif text-5xl sm:text-6xl font-semibold leading-tight text-ivory-50">
+          Slow Down.<br /><span class="italic text-amber-light">Nourish Your Crown.</span>
+        </h1>
+        <p class="text-base text-ivory-200/80 leading-relaxed">
+          Hair oiling isn’t a rush — it is a ten-minute sanctuary. Follow our three distinct ritual methods tailored to fine, thick, curly, or stressed hair.
+        </p>
+      </div>
+      <div class="lg:col-span-6">
+        <div class="overflow-hidden rounded-[2rem] border border-amber-gold/30 shadow-velvet">
+          <img src="assets/images/oil-ritual.jpg" alt="Applying golden Herb Velvet Hair Oil drops to fingertips" class="h-[400px] w-full object-cover" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Three Ways To Use -->
+  <section class="mx-auto max-w-7xl px-6 py-20">
+    <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+      <p class="text-xs font-bold uppercase tracking-[0.24em] text-amber-dark">Three Ways To Glow</p>
+      <h2 class="mt-2 font-serif text-4xl sm:text-5xl font-semibold text-velvet-900">Tailored To Your Schedule</h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div class="rounded-3xl border border-ivory-300 bg-white p-8 shadow-sm reveal">
+        <span class="inline-block rounded-full bg-velvet-100 px-3.5 py-1 text-[10px] font-bold uppercase tracking-[0.18em] text-velvet-800">Pre-Wash Treatment</span>
+        <h3 class="mt-4 font-serif text-3xl font-semibold text-velvet-900">1. Root Awakening</h3>
+        <p class="mt-3 text-sm leading-relaxed text-ink-700">Apply 1 full dropper directly to dry scalp 2 hours before washing. Massage gently in upward circles to stimulate blood flow before rinsing with a mild cleanser.</p>
+        <p class="mt-5 text-xs font-semibold text-amber-dark">Best for: Hair fall &amp; scalp dryness</p>
+      </div>
+
+      <div class="rounded-3xl border border-ivory-300 bg-white p-8 shadow-sm reveal reveal-delay-1">
+        <span class="inline-block rounded-full bg-velvet-100 px-3.5 py-1 text-[10px] font-bold uppercase tracking-[0.18em] text-velvet-800">Overnight Silk Mask</span>
+        <h3 class="mt-4 font-serif text-3xl font-semibold text-velvet-900">2. Deep Repair Wrap</h3>
+        <p class="mt-3 text-sm leading-relaxed text-ink-700">Warm 6–8 drops between palms and glide down mid-lengths to split ends. Braid loosely in a silk scarf overnight and cleanse in the morning for mirror softness.</p>
+        <p class="mt-5 text-xs font-semibold text-amber-dark">Best for: Dry, bleached, or curly hair</p>
+      </div>
+
+      <div class="rounded-3xl border border-ivory-300 bg-white p-8 shadow-sm reveal reveal-delay-2">
+        <span class="inline-block rounded-full bg-velvet-100 px-3.5 py-1 text-[10px] font-bold uppercase tracking-[0.18em] text-velvet-800">Post-Wash Finishing</span>
+        <h3 class="mt-4 font-serif text-3xl font-semibold text-velvet-900">3. Velvet Seal</h3>
+        <p class="mt-3 text-sm leading-relaxed text-ink-700">Smooth just 1–2 micro-drops onto damp or dry ends after styling to tame static flyaways, protect from humidity, and impart instant luminous shine.</p>
+        <p class="mt-5 text-xs font-semibold text-amber-dark">Best for: Daily frizz control &amp; gloss</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE HAIR TYPE QUIZ -->
+  <section id="hair-quiz" class="bg-velvet-900 text-ivory-100 py-20 lg:py-24 relative overflow-hidden velvet-grain">
+    <div class="relative z-10 mx-auto max-w-4xl px-6">
+      <div class="text-center mb-10">
+        <p class="text-xs font-bold uppercase tracking-[0.25em] text-amber-light">Personalized Apothecary Match</p>
+        <h2 class="mt-2 font-serif text-4xl sm:text-5xl font-semibold text-ivory-50">Find Your Velvet Prescription</h2>
+        <p class="mt-2 text-sm text-ivory-200/75">Answer 3 quick questions to get your tailored dosage and elixir match.</p>
+      </div>
+
+      <div class="rounded-[2rem] border border-amber-gold/30 bg-velvet-800/80 p-8 sm:p-10 shadow-velvet backdrop-blur-md">
+        <form id="hv-quiz-form" class="space-y-8">
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-[0.18em] text-amber-light mb-3">1. What is your primary hair concern?</label>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <label class="cursor-pointer rounded-2xl border border-white/15 bg-velvet-900/70 p-4 hover:border-amber-gold transition flex items-center gap-3">
+                <input type="radio" name="concern" value="shedding" checked class="accent-amber-gold" />
+                <span class="text-sm">Thinning &amp; Shedding</span>
+              </label>
+              <label class="cursor-pointer rounded-2xl border border-white/15 bg-velvet-900/70 p-4 hover:border-amber-gold transition flex items-center gap-3">
+                <input type="radio" name="concern" value="dryness" class="accent-amber-gold" />
+                <span class="text-sm">Dryness &amp; Frizz</span>
+              </label>
+              <label class="cursor-pointer rounded-2xl border border-white/15 bg-velvet-900/70 p-4 hover:border-amber-gold transition flex items-center gap-3">
+                <input type="radio" name="concern" value="scalp" class="accent-amber-gold" />
+                <span class="text-sm">Dry / Flaky Scalp</span>
+              </label>
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-[0.18em] text-amber-light mb-3">2. How would you describe your strand thickness?</label>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <label class="cursor-pointer rounded-2xl border border-white/15 bg-velvet-900/70 p-4 hover:border-amber-gold transition flex items-center gap-3">
+                <input type="radio" name="texture" value="fine" checked class="accent-amber-gold" />
+                <span class="text-sm">Fine / Delicate</span>
+              </label>
+              <label class="cursor-pointer rounded-2xl border border-white/15 bg-velvet-900/70 p-4 hover:border-amber-gold transition flex items-center gap-3">
+                <input type="radio" name="texture" value="medium" class="accent-amber-gold" />
+                <span class="text-sm">Medium / Wavy</span>
+              </label>
+              <label class="cursor-pointer rounded-2xl border border-white/15 bg-velvet-900/70 p-4 hover:border-amber-gold transition flex items-center gap-3">
+                <input type="radio" name="texture" value="thick" class="accent-amber-gold" />
+                <span class="text-sm">Thick / Coily</span>
+              </label>
+            </div>
+          </div>
+
+          <button type="submit" class="btn-gold w-full rounded-full py-4 text-xs font-bold uppercase tracking-[0.18em]">
+            Reveal My Custom Ritual
+          </button>
+        </form>
+
+        <div id="hv-quiz-result" class="hidden mt-8 rounded-2xl border border-amber-gold/40 bg-velvet-950/80 p-6 space-y-4"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ ACCORDION -->
+  <section id="faq" class="mx-auto max-w-4xl px-6 py-20">
+    <div class="text-center mb-12 reveal">
+      <p class="text-xs font-bold uppercase tracking-[0.24em] text-amber-dark">Questions &amp; Answers</p>
+      <h2 class="mt-2 font-serif text-4xl sm:text-5xl font-semibold text-velvet-900">Ritual FAQ</h2>
+    </div>
+
+    <div class="space-y-4">
+      <div class="faq-item active rounded-2xl border border-ivory-300 bg-white px-6 py-5">
+        <button class="faq-trigger flex w-full items-center justify-between text-left">
+          <span class="font-serif text-2xl font-semibold text-velvet-900">Will Herb Velvet Hair Oil make fine hair look greasy?</span>
+          <span class="faq-icon text-2xl text-amber-dark font-light">+</span>
+        </button>
+        <div class="faq-content pt-3 text-sm leading-relaxed text-ink-700">
+          Not at all. Because we use lightweight cold-pressed botanical oils without heavy mineral oils or petroleum waxes, it rinses cleanly as a pre-wash treatment and absorbs seamlessly when used 1–2 drops on damp ends.
+        </div>
+      </div>
+
+      <div class="faq-item rounded-2xl border border-ivory-300 bg-white px-6 py-5">
+        <button class="faq-trigger flex w-full items-center justify-between text-left">
+          <span class="font-serif text-2xl font-semibold text-velvet-900">How soon will I notice stronger, fuller-looking hair?</span>
+          <span class="faq-icon text-2xl text-amber-dark font-light">+</span>
+        </button>
+        <div class="faq-content pt-3 text-sm leading-relaxed text-ink-700">
+          Most guests notice softer, shinier, easier-to-detangle hair from their very first ritual. Visible improvements in shedding and new baby-hair density typically appear after 4–8 weeks of consistent twice-weekly scalp massages.
+        </div>
+      </div>
+
+      <div class="faq-item rounded-2xl border border-ivory-300 bg-white px-6 py-5">
+        <button class="faq-trigger flex w-full items-center justify-between text-left">
+          <span class="font-serif text-2xl font-semibold text-velvet-900">Is it safe for color-treated, keratin-treated, or chemically relaxed hair?</span>
+          <span class="faq-icon text-2xl text-amber-dark font-light">+</span>
+        </button>
+        <div class="faq-content pt-3 text-sm leading-relaxed text-ink-700">
+          Yes! Herb Velvet is 100% free from sulfates, alcohol, and harsh essential-oil solvents, making it gentle and restorative for dyed, bleached, or keratin-smoothed strands.
+        </div>
+      </div>
+
+      <div class="faq-item rounded-2xl border border-ivory-300 bg-white px-6 py-5">
+        <button class="faq-trigger flex w-full items-center justify-between text-left">
+          <span class="font-serif text-2xl font-semibold text-velvet-900">How should I store my amber glass bottle?</span>
+          <span class="faq-icon text-2xl text-amber-dark font-light">+</span>
+        </button>
+        <div class="faq-content pt-3 text-sm leading-relaxed text-ink-700">
+          Keep the bottle tightly sealed in a cool cabinet away from direct midday sunlight. Each batch stays at peak potency for 18 months unopened and 12 months after opening.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-velvet-950 text-ivory-200 border-t border-amber-gold/25">
+    <div class="mx-auto max-w-7xl px-6 py-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
+      <div class="lg:col-span-4 space-y-4">
+        <div class="flex items-center gap-3">
+          <span class="flex h-10 w-10 items-center justify-center rounded-full border border-amber-gold/50 bg-velvet-900 font-serif text-xl text-amber-gold">HV</span>
+          <div>
+            <p class="font-serif text-xl font-semibold tracking-[0.14em] text-ivory-50">HERB VELVET</p>
+            <p class="text-[9px] uppercase tracking-[0.3em] text-amber-light">Botanical Hair Oil</p>
+          </div>
+        </div>
+        <p class="text-sm leading-relaxed text-ivory-200/75 max-w-xs">
+          Handcrafted small-batch herbal hair elixirs uniting sacred Ayurvedic botanicals with effortless modern luxury.
+        </p>
+      </div>
+      <div class="lg:col-span-2 space-y-3">
+        <h4 class="text-xs font-bold uppercase tracking-[0.2em] text-amber-light">Explore</h4>
+        <ul class="space-y-2 text-sm text-ivory-200/80">
+          <li><a href="shop.html" class="hover:text-amber-light transition">Shop Elixirs</a></li>
+          <li><a href="ingredients.html" class="hover:text-amber-light transition">21 Botanicals</a></li>
+          <li><a href="ritual.html" class="hover:text-amber-light transition">The Velvet Ritual</a></li>
+          <li><a href="story.html" class="hover:text-amber-light transition">Our Heritage</a></li>
+        </ul>
+      </div>
+      <div class="lg:col-span-2 space-y-3">
+        <h4 class="text-xs font-bold uppercase tracking-[0.2em] text-amber-light">Care</h4>
+        <ul class="space-y-2 text-sm text-ivory-200/80">
+          <li><a href="ritual.html#hair-quiz" class="hover:text-amber-light transition">Hair Type Quiz</a></li>
+          <li><a href="ritual.html#faq" class="hover:text-amber-light transition">Ritual FAQ</a></li>
+          <li><a href="contact.html" class="hover:text-amber-light transition">Stockists</a></li>
+          <li><a href="contact.html" class="hover:text-amber-light transition">Wholesale</a></li>
+        </ul>
+      </div>
+      <div class="lg:col-span-4 space-y-4">
+        <h4 class="text-xs font-bold uppercase tracking-[0.2em] text-amber-light">Join The Velvet Circle</h4>
+        <p class="text-sm text-ivory-200/75">Receive seasonal apothecary notes and 15% off your first ritual bottle.</p>
+        <form data-newsletter-form class="flex gap-2">
+          <input type="email" required placeholder="Your email address" class="w-full rounded-full border border-white/15 bg-velvet-900 px-4 py-3 text-xs text-ivory-100 placeholder-ivory-200/40 focus:border-amber-gold focus:outline-none" />
+          <button type="submit" class="btn-gold rounded-full px-5 py-3 text-xs font-bold uppercase tracking-wider flex-shrink-0">Join</button>
+        </form>
+      </div>
+    </div>
+    <div class="border-t border-white/10 py-6 px-6 text-center text-xs text-ivory-200/55">
+      © 2026 HERB VELVET HAIR OIL. Crafted with Pure Botanicals. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    (function () {
+      const form = document.getElementById('hv-quiz-form');
+      const resultBox = document.getElementById('hv-quiz-result');
+
+      const recommendations = {
+        shedding: {
+          productId: 'hv-complete-ritual-set',
+          title: 'The Royal Velvet Ritual Trio',
+          dosage: '3x weekly scalp massage with Root Revival Serum + Weekend Elixir',
+          note: 'Combining Rosemary, Bhringraj, and Neem-wood acupressure maximizes follicle micro-circulation.',
+        },
+        dryness: {
+          productId: 'hv-overnight-mask',
+          title: 'Velvet Silk Overnight Repair Oil',
+          dosage: '6–8 drops mid-lengths to ends overnight + 2 drops damp sealing',
+          note: 'Moringa seed and Hibiscus mucilage wrap brittle cuticles in weightless hydration.',
+        },
+        scalp: {
+          productId: 'hv-scalp-serum-50',
+          title: 'Root Revival Botanical Scalp Serum',
+          dosage: '1/2 dropper along parting lines every alternate evening',
+          note: 'Cold-pressed Black Seed and Gotu Kola soothe flakiness and restore natural scalp balance.',
+        },
+      };
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const concern = form.concern.value;
+        const texture = form.texture.value;
+        const rec = recommendations[concern] || recommendations.shedding;
+
+        const dropTip =
+          texture === 'fine'
+            ? 'For fine strands, stick to 3–4 drops pre-wash and rinse twice gently.'
+            : texture === 'thick'
+            ? 'For thick or coily hair, feel free to double your length dosage for rich slip.'
+            : 'For medium hair, 5 drops scalp-to-tip twice weekly keeps shine effortless.';
+
+        resultBox.innerHTML = `
+          <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-amber-light">Your Matched Formula</p>
+          <h3 class="font-serif text-3xl text-ivory-50">${rec.title}</h3>
+          <p class="text-sm text-ivory-200/85">${rec.note} ${dropTip}</p>
+          <p class="text-xs font-semibold text-amber-light">Recommended Routine: ${rec.dosage}</p>
+          <div class="pt-2 flex flex-wrap gap-3">
+            <button onclick="addToCart('${rec.productId}')" class="btn-gold rounded-full px-6 py-3 text-xs font-bold uppercase tracking-[0.15em]">
+              Add Matched Formula to Bag
+            </button>
+            <a href="shop.html" class="rounded-full border border-white/25 px-6 py-3 text-xs font-semibold uppercase tracking-[0.15em] text-ivory-100 hover:border-amber-gold">
+              Browse All
+            </a>
+          </div>
+        `;
+        resultBox.classList.remove('hidden');
+      });
+    })();
+  </script>
+</body>
+</html>

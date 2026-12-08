@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact &amp; Stockists — HERB VELVET HAIR OIL</title>
+  <meta name="description" content="Connect with the Herb Velvet Hair Oil apothecary concierge, explore boutique stockists, or inquire about salon wholesale partnerships." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="bg-ivory-100 text-ink-900">
+
+  <div class="bg-velvet-950 text-ivory-100 text-[11px] tracking-[0.2em] uppercase py-2.5 px-4 text-center border-b border-amber-gold/20">
+    Complimentary Express Shipping Over $75 &nbsp;•&nbsp; Small-Batch 72-Hour Botanical Infusion
+  </div>
+
+  <!-- Navigation -->
+  <header id="hv-navbar" class="nav-glass sticky top-0 z-50 bg-velvet-900/95 text-ivory-100 border-b border-white/10">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
+      <a href="index.html" class="group flex items-center gap-3">
+        <span class="flex h-10 w-10 items-center justify-center rounded-full border border-amber-gold/50 bg-velvet-800 font-serif text-xl font-semibold text-amber-gold transition group-hover:border-amber-gold">HV</span>
+        <div>
+          <span class="block font-serif text-xl font-semibold tracking-[0.14em] text-ivory-50 leading-none">HERB VELVET</span>
+          <span class="block text-[9px] uppercase tracking-[0.3em] text-amber-light mt-1">Botanical Hair Oil</span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-8 text-xs font-medium uppercase tracking-[0.16em] text-ivory-200">
+        <a href="index.html" class="nav-link-hover hover:text-amber-light transition">Home</a>
+        <a href="shop.html" class="nav-link-hover hover:text-amber-light transition">Shop</a>
+        <a href="ingredients.html" class="nav-link-hover hover:text-amber-light transition">Botanicals</a>
+        <a href="ritual.html" class="nav-link-hover hover:text-amber-light transition">The Ritual</a>
+        <a href="story.html" class="nav-link-hover hover:text-amber-light transition">Our Story</a>
+        <a href="contact.html" class="nav-link-hover active text-amber-light">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="ritual.html#hair-quiz" class="hidden sm:inline-flex items-center rounded-full border border-amber-gold/40 px-4 py-2 text-[11px] font-semibold uppercase tracking-[0.14em] text-amber-light transition hover:bg-amber-gold hover:text-velvet-900">
+          Hair Quiz
+        </a>
+        <button data-open-cart aria-label="Open shopping bag" class="relative flex items-center gap-2 rounded-full bg-velvet-800 px-4 py-2 text-xs font-semibold uppercase tracking-[0.12em] text-ivory-100 border border-white/15 transition hover:border-amber-gold">
+          <svg class="h-4 w-4 text-amber-light" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+          <span class="hidden sm:inline">Bag</span>
+          <span data-cart-count class="hidden flex h-5 w-5 items-center justify-center rounded-full bg-amber-gold text-[10px] font-bold text-velvet-950">0</span>
+        </button>
+        <button id="hv-mobile-toggle" aria-label="Open menu" class="lg:hidden flex h-10 w-10 items-center justify-center rounded-full border border-white/15 text-ivory-100">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="hv-mobile-menu" class="fixed inset-0 z-[75] hidden opacity-0 transition-opacity duration-300 bg-velvet-950/95 backdrop-blur-lg flex flex-col justify-between p-8 text-ivory-100">
+    <div class="flex items-center justify-between">
+      <span class="font-serif text-2xl tracking-[0.16em] text-amber-light">HERB VELVET</span>
+      <button id="hv-mobile-close" aria-label="Close menu" class="flex h-10 w-10 items-center justify-center rounded-full border border-white/20">
+        <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <nav class="flex flex-col gap-6 font-serif text-3xl">
+      <a href="index.html" class="hover:text-amber-light transition">Home</a>
+      <a href="shop.html" class="hover:text-amber-light transition">Shop Elixirs</a>
+      <a href="ingredients.html" class="hover:text-amber-light transition">21 Botanicals</a>
+      <a href="ritual.html" class="hover:text-amber-light transition">The Velvet Ritual</a>
+      <a href="story.html" class="hover:text-amber-light transition">Our Story</a>
+      <a href="contact.html" class="text-amber-light">Contact &amp; Stockists</a>
+    </nav>
+    <div class="border-t border-white/15 pt-6 text-xs text-ivory-200/70">
+      100% Cold-Infused Herbal Care • Zero Mineral Oils • Zero Silicones
+    </div>
+  </div>
+
+  <!-- Contact Hero -->
+  <section class="bg-velvet-900 text-ivory-100 py-16 lg:py-20 relative overflow-hidden velvet-grain">
+    <div class="mx-auto max-w-4xl px-6 text-center space-y-4 relative z-10">
+      <p class="text-xs font-bold uppercase tracking-[0.25em] text-amber-light">Apothecary Concierge</p>
+      <h1 class="font-serif text-5xl sm:text-6xl font-semibold text-ivory-50">Speak With Our Botanical Team</h1>
+      <p class="text-base text-ivory-200/80 max-w-xl mx-auto">
+        Questions about your hair ritual, order dispatch, boutique stockists, or salon partnerships? We reply within 24 hours.
+      </p>
+    </div>
+  </section>
+
+  <!-- Main Contact Grid -->
+  <main class="mx-auto max-w-7xl px-6 py-20 grid grid-cols-1 lg:grid-cols-12 gap-12">
+    <!-- Left Details -->
+    <div class="lg:col-span-5 space-y-8">
+      <div class="rounded-3xl border border-ivory-300 bg-white p-8 shadow-sm space-y-6">
+        <div>
+          <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-amber-dark">Direct Channels</p>
+          <h2 class="mt-2 font-serif text-3xl font-semibold text-velvet-900">Herb Velvet Atelier</h2>
+        </div>
+
+        <div class="space-y-4 text-sm text-ink-700">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-wider text-velvet-900">Customer &amp; Hair Care Concierge</p>
+            <p class="mt-1">concierge@herbvelvet.com</p>
+          </div>
+          <div>
+            <p class="text-xs font-bold uppercase tracking-wider text-velvet-900">Salon &amp; Boutique Wholesale</p>
+            <p class="mt-1">partners@herbvelvet.com</p>
+          </div>
+          <div>
+            <p class="text-xs font-bold uppercase tracking-wider text-velvet-900">Flagship Apothecary Studio</p>
+            <p class="mt-1">42 Cinnamon Gardens Lane, Colombo 07</p>
+          </div>
+          <div>
+            <p class="text-xs font-bold uppercase tracking-wider text-velvet-900">Atelier Hours</p>
+            <p class="mt-1">Monday – Saturday, 9:30 AM – 6:30 PM</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stockists -->
+      <div class="rounded-3xl bg-velvet-900 text-ivory-100 p-8 shadow-velvet space-y-4">
+        <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-amber-light">Select Stockists</p>
+        <h3 class="font-serif text-3xl text-ivory-50">Find Us In Boutiques</h3>
+        <ul class="space-y-3 text-sm text-ivory-200/85 pt-2">
+          <li class="flex justify-between border-b border-white/10 pb-2">
+            <span>The Botanica Concept Store</span><span class="text-amber-light">Colombo 07</span>
+          </li>
+          <li class="flex justify-between border-b border-white/10 pb-2">
+            <span>Serene Wellness Spa</span><span class="text-amber-light">Galle Fort</span>
+          </li>
+          <li class="flex justify-between">
+            <span>Loom &amp; Leaf Sanctuary</span><span class="text-amber-light">Kandy</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Right Contact Form -->
+    <div class="lg:col-span-7">
+      <div class="rounded-[2rem] border border-ivory-300 bg-white p-8 sm:p-10 shadow-sm">
+        <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-amber-dark">Send A Note</p>
+        <h2 class="mt-2 font-serif text-4xl font-semibold text-velvet-900">We’d Love To Hear From You</h2>
+
+        <form id="hv-contact-form" class="mt-8 space-y-6">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div>
+              <label for="c-name" class="block text-xs font-bold uppercase tracking-wider text-velvet-900 mb-2">Full Name</label>
+              <input id="c-name" type="text" required placeholder="Kavindi Perera" class="w-full rounded-2xl border border-ivory-300 bg-ivory-50 px-4 py-3.5 text-sm focus:border-velvet-900 focus:outline-none" />
+            </div>
+            <div>
+              <label for="c-email" class="block text-xs font-bold uppercase tracking-wider text-velvet-900 mb-2">Email Address</label>
+              <input id="c-email" type="email" required placeholder="you@example.com" class="w-full rounded-2xl border border-ivory-300 bg-ivory-50 px-4 py-3.5 text-sm focus:border-velvet-900 focus:outline-none" />
+            </div>
+          </div>
+
+          <div>
+            <label for="c-topic" class="block text-xs font-bold uppercase tracking-wider text-velvet-900 mb-2">Inquiry Topic</label>
+            <select id="c-topic" class="w-full rounded-2xl border border-ivory-300 bg-ivory-50 px-4 py-3.5 text-sm focus:border-velvet-900 focus:outline-none">
+              <option>Personalized Hair Ritual Advice</option>
+              <option>Order Support &amp; Delivery</option>
+              <option>Salon / Boutique Wholesale</option>
+              <option>Press &amp; Collaborations</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="c-msg" class="block text-xs font-bold uppercase tracking-wider text-velvet-900 mb-2">Your Message</label>
+            <textarea id="c-msg" rows="5" required placeholder="Tell us about your hair goals or question..." class="w-full rounded-2xl border border-ivory-300 bg-ivory-50 px-4 py-3.5 text-sm focus:border-velvet-900 focus:outline-none"></textarea>
+          </div>
+
+          <button type="submit" class="btn-gold w-full rounded-full py-4 text-xs font-bold uppercase tracking-[0.18em]">
+            Send Message To Atelier
+          </button>
+        </form>
+
+        <div id="hv-contact-success" class="hidden mt-6 rounded-2xl border border-velvet-700/30 bg-velvet-100 p-5 text-sm text-velvet-900">
+          Thank you! Your message has been received by our Herb Velvet concierge team.
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-velvet-950 text-ivory-200 border-t border-amber-gold/25">
+    <div class="mx-auto max-w-7xl px-6 py-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
+      <div class="lg:col-span-4 space-y-4">
+        <div class="flex items-center gap-3">
+          <span class="flex h-10 w-10 items-center justify-center rounded-full border border-amber-gold/50 bg-velvet-900 font-serif text-xl text-amber-gold">HV</span>
+          <div>
+            <p class="font-serif text-xl font-semibold tracking-[0.14em] text-ivory-50">HERB VELVET</p>
+            <p class="text-[9px] uppercase tracking-[0.3em] text-amber-light">Botanical Hair Oil</p>
+          </div>
+        </div>
+        <p class="text-sm leading-relaxed text-ivory-200/75 max-w-xs">
+          Handcrafted small-batch herbal hair elixirs uniting sacred Ayurvedic botanicals with effortless modern luxury.
+        </p>
+      </div>
+      <div class="lg:col-span-2 space-y-3">
+        <h4 class="text-xs font-bold uppercase tracking-[0.2em] text-amber-light">Explore</h4>
+        <ul class="space-y-2 text-sm text-ivory-200/80">
+          <li><a href="shop.html" class="hover:text-amber-light transition">Shop Elixirs</a></li>
+          <li><a href="ingredients.html" class="hover:text-amber-light transition">21 Botanicals</a></li>
+          <li><a href="ritual.html" class="hover:text-amber-light transition">The Velvet Ritual</a></li>
+          <li><a href="story.html" class="hover:text-amber-light transition">Our Heritage</a></li>
+        </ul>
+      </div>
+      <div class="lg:col-span-2 space-y-3">
+        <h4 class="text-xs font-bold uppercase tracking-[0.2em] text-amber-light">Care</h4>
+        <ul class="space-y-2 text-sm text-ivory-200/80">
+          <li><a href="ritual.html#hair-quiz" class="hover:text-amber-light transition">Hair Type Quiz</a></li>
+          <li><a href="ritual.html#faq" class="hover:text-amber-light transition">Ritual FAQ</a></li>
+          <li><a href="contact.html" class="hover:text-amber-light transition">Stockists</a></li>
+          <li><a href="contact.html" class="hover:text-amber-light transition">Wholesale</a></li>
+        </ul>
+      </div>
+      <div class="lg:col-span-4 space-y-4">
+        <h4 class="text-xs font-bold uppercase tracking-[0.2em] text-amber-light">Join The Velvet Circle</h4>
+        <p class="text-sm text-ivory-200/75">Receive seasonal apothecary notes and 15% off your first ritual bottle.</p>
+        <form data-newsletter-form class="flex gap-2">
+          <input type="email" required placeholder="Your email address" class="w-full rounded-full border border-white/15 bg-velvet-900 px-4 py-3 text-xs text-ivory-100 placeholder-ivory-200/40 focus:border-amber-gold focus:outline-none" />
+          <button type="submit" class="btn-gold rounded-full px-5 py-3 text-xs font-bold uppercase tracking-wider flex-shrink-0">Join</button>
+        </form>
+      </div>
+    </div>
+    <div class="border-t border-white/10 py-6 px-6 text-center text-xs text-ivory-200/55">
+      © 2026 HERB VELVET HAIR OIL. Crafted with Pure Botanicals. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.getElementById('hv-contact-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      this.reset();
+      document.getElementById('hv-contact-success').classList.remove('hidden');
+      window.showToast('Message sent to Herb Velvet Atelier');
+    });
+  </script>
+</body>
+</html>

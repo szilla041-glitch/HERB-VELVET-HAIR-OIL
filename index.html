@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HERB VELVET HAIR OIL — Botanical Luxury Hair Elixir</title>
+  <meta name="description" content="Herb Velvet Hair Oil — Small-batch 72-hour cold-infused 21-herb botanical elixir for fuller roots, calmer scalps, and mirror-velvet shine." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN & Custom Theme -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="bg-ivory-100 text-ink-900">
+
+  <!-- Announcement Strip -->
+  <div class="bg-velvet-950 text-ivory-100 text-[11px] tracking-[0.2em] uppercase py-2.5 px-4 text-center border-b border-amber-gold/20">
+    Complimentary Express Shipping Over $75 &nbsp;•&nbsp; Small-Batch 72-Hour Botanical Infusion
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <header id="hv-navbar" class="nav-glass sticky top-0 z-50 bg-velvet-900/95 text-ivory-100 border-b border-white/10">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
+      <!-- Brand Logo -->
+      <a href="index.html" class="group flex items-center gap-3">
+        <span class="flex h-10 w-10 items-center justify-center rounded-full border border-amber-gold/50 bg-velvet-800 font-serif text-xl font-semibold text-amber-gold transition group-hover:border-amber-gold">
+          HV
+        </span>
+        <div>
+          <span class="block font-serif text-xl font-semibold tracking-[0.14em] text-ivory-50 leading-none">HERB VELVET</span>
+          <span class="block text-[9px] uppercase tracking-[0.3em] text-amber-light mt-1">Botanical Hair Oil</span>
+        </div>
+      </a>
+
+      <!-- Desktop Links -->
+      <nav class="hidden lg:flex items-center gap-8 text-xs font-medium uppercase tracking-[0.16em] text-ivory-200">
+        <a href="index.html" class="nav-link-hover active text-amber-light">Home</a>
+        <a href="shop.html" class="nav-link-hover hover:text-amber-light transition">Shop</a>
+        <a href="ingredients.html" class="nav-link-hover hover:text-amber-light transition">Botanicals</a>
+        <a href="ritual.html" class="nav-link-hover hover:text-amber-light transition">The Ritual</a>
+        <a href="story.html" class="nav-link-hover hover:text-amber-light transition">Our Story</a>
+        <a href="contact.html" class="nav-link-hover hover:text-amber-light transition">Contact</a>
+      </nav>
+
+      <!-- Actions -->
+      <div class="flex items-center gap-3">
+        <a href="ritual.html#hair-quiz" class="hidden sm:inline-flex items-center rounded-full border border-amber-gold/40 px-4 py-2 text-[11px] font-semibold uppercase tracking-[0.14em] text-amber-light transition hover:bg-amber-gold hover:text-velvet-900">
+          Hair Quiz
+        </a>
+        <button data-open-cart aria-label="Open shopping bag" class="relative flex items-center gap-2 rounded-full bg-velvet-800 px-4 py-2 text-xs font-semibold uppercase tracking-[0.12em] text-ivory-100 border border-white/15 transition hover:border-amber-gold">
+          <svg class="h-4 w-4 text-amber-light" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+          <span class="hidden sm:inline">Bag</span>
+          <span data-cart-count class="hidden flex h-5 w-5 items-center justify-center rounded-full bg-amber-gold text-[10px] font-bold text-velvet-950">0</span>
+        </button>
+        <button id="hv-mobile-toggle" aria-label="Open menu" class="lg:hidden flex h-10 w-10 items-center justify-center rounded-full border border-white/15 text-ivory-100">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Fullscreen Drawer -->
+  <div id="hv-mobile-menu" class="fixed inset-0 z-[75] hidden opacity-0 transition-opacity duration-300 bg-velvet-950/95 backdrop-blur-lg flex flex-col justify-between p-8 text-ivory-100">
+    <div class="flex items-center justify-between">
+      <span class="font-serif text-2xl tracking-[0.16em] text-amber-light">HERB VELVET</span>
+      <button id="hv-mobile-close" aria-label="Close menu" class="flex h-10 w-10 items-center justify-center rounded-full border border-white/20">
+        <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <nav class="flex flex-col gap-6 font-serif text-3xl">
+      <a href="index.html" class="text-amber-light">Home</a>
+      <a href="shop.html" class="hover:text-amber-light transition">Shop Elixirs</a>
+      <a href="ingredients.html" class="hover:text-amber-light transition">21 Botanicals</a>
+      <a href="ritual.html" class="hover:text-amber-light transition">The Velvet Ritual</a>
+      <a href="story.html" class="hover:text-amber-light transition">Our Story</a>
+      <a href="contact.html" class="hover:text-amber-light transition">Contact &amp; Stockists</a>
+    </nav>
+    <div class="border-t border-white/15 pt-6 text-xs text-ivory-200/70">
+      100% Cold-Infused Herbal Care • Zero Mineral Oils • Zero Silicones
+    </div>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section class="relative overflow-hidden bg-velvet-900 text-ivory-100 velvet-grain">
+    <div class="absolute -top-24 -right-24 h-[520px] w-[520px] rounded-full bg-radial-gold blur-2xl pointer-events-none"></div>
+    <div class="absolute bottom-0 left-0 h-72 w-72 rounded-full bg-velvet-700/30 blur-3xl pointer-events-none"></div>
+
+    <div class="relative z-10 mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-6 py-16 lg:grid-cols-12 lg:py-24">
+      <!-- Left Editorial Copy -->
+      <div class="lg:col-span-6 space-y-7">
+        <div class="inline-flex items-center gap-2.5 rounded-full border border-amber-gold/35 bg-velvet-800/80 px-4 py-1.5 text-[11px] font-semibold uppercase tracking-[0.22em] text-amber-light">
+          <span class="h-1.5 w-1.5 rounded-full bg-amber-gold animate-pulse"></span>
+          Ayurvedic Heritage • Modern Velvet Finish
+        </div>
+
+        <h1 class="font-serif text-5xl sm:text-6xl lg:text-[4.4rem] font-semibold leading-[1.03] tracking-tight text-ivory-50">
+          Crowned in <span class="italic font-medium text-amber-light">Velvet.</span><br />
+          Rooted in Pure Herbs.
+        </h1>
+
+        <p class="max-w-xl text-base sm:text-lg leading-relaxed text-ivory-200/85">
+          Meet <strong class="font-semibold text-ivory-50">Herb Velvet Hair Oil</strong> — a 72-hour cold-infused elixir of 21 wildcrafted botanicals including Rosemary, Bhringraj, Amla, and Cold-Pressed Argan. Designed to fortify roots, calm your scalp, and wrap every strand in weightless liquid silk.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-4 pt-2">
+          <a href="shop.html" class="btn-gold inline-flex items-center gap-3 rounded-full px-8 py-4 text-xs font-bold uppercase tracking-[0.18em] shadow-gold">
+            Shop Signature Elixir
+            <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+          </a>
+          <a href="ingredients.html" class="inline-flex items-center gap-2 rounded-full border border-ivory-200/30 px-7 py-4 text-xs font-semibold uppercase tracking-[0.18em] text-ivory-100 transition hover:border-amber-gold hover:text-amber-light">
+            Explore 21 Herbs
+          </a>
+        </div>
+
+        <!-- Trust Strip -->
+        <div class="grid grid-cols-3 gap-6 border-t border-white/15 pt-7 max-w-lg">
+          <div>
+            <p class="font-serif text-2xl sm:text-3xl font-semibold text-amber-light">4.9 / 5</p>
+            <p class="mt-1 text-[11px] uppercase tracking-wider text-ivory-200/70">1,200+ Reviews</p>
+          </div>
+          <div>
+            <p class="font-serif text-2xl sm:text-3xl font-semibold text-amber-light">72 Hrs</p>
+            <p class="mt-1 text-[11px] uppercase tracking-wider text-ivory-200/70">Slow Infusion</p>
+          </div>
+          <div>
+            <p class="font-serif text-2xl sm:text-3xl font-semibold text-amber-light">0%</p>
+            <p class="mt-1 text-[11px] uppercase tracking-wider text-ivory-200/70">Silicones &amp; Sulfates</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Product Showcase -->
+      <div class="lg:col-span-6 relative flex justify-center">
+        <div class="relative w-full max-w-lg">
+          <!-- Gold Ring Frame -->
+          <div class="absolute -inset-4 rounded-[2.5rem] border border-amber-gold/25 pointer-events-none"></div>
+          <div class="relative overflow-hidden rounded-[2rem] bg-velvet-800 shadow-velvet">
+            <img
+              src="assets/images/hero-bottle.jpg"
+              alt="Herb Velvet Hair Oil signature amber glass dropper bottle surrounded by rosemary and hibiscus"
+              class="w-full h-[460px] sm:h-[540px] object-cover float-gentle"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-velvet-950/75 via-transparent to-transparent"></div>
+
+            <!-- Floating Spec Card -->
+            <div class="absolute bottom-5 left-5 right-5 rounded-2xl border border-amber-gold/30 bg-velvet-950/80 backdrop-blur-md p-4 sm:p-5 flex items-center justify-between gap-4">
+              <div>
+                <p class="text-[10px] font-semibold uppercase tracking-[0.22em] text-amber-light">Flagship Formula</p>
+                <p class="font-serif text-xl font-semibold text-ivory-50">Herb Velvet Elixir • 100ml</p>
+                <p class="text-xs text-ivory-200/75">Rosemary + Bhringraj + Virgin Argan</p>
+              </div>
+              <button onclick="addToCart('hv-signature-100')" class="btn-gold flex-shrink-0 rounded-full px-5 py-2.5 text-[11px] font-bold uppercase tracking-[0.14em]">
+                Add — $48
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INFINITE BOTANICAL MARQUEE -->
+  <div class="overflow-hidden border-y border-ivory-300 bg-ivory-200 py-4 text-velvet-900">
+    <div class="marquee-track flex items-center gap-10 text-xs font-semibold uppercase tracking-[0.26em]">
+      <span>Organic Rosemary</span><span class="text-amber-dark">✦</span>
+      <span>Wild Bhringraj</span><span class="text-amber-dark">✦</span>
+      <span>Cold-Macerated Amla</span><span class="text-amber-dark">✦</span>
+      <span>Crimson Hibiscus</span><span class="text-amber-dark">✦</span>
+      <span>Virgin Black Seed</span><span class="text-amber-dark">✦</span>
+      <span>Golden Fenugreek</span><span class="text-amber-dark">✦</span>
+      <span>Moringa Kernel</span><span class="text-amber-dark">✦</span>
+      <span>Vetiver Root</span><span class="text-amber-dark">✦</span>
+      <span>Organic Rosemary</span><span class="text-amber-dark">✦</span>
+      <span>Wild Bhringraj</span><span class="text-amber-dark">✦</span>
+      <span>Cold-Macerated Amla</span><span class="text-amber-dark">✦</span>
+      <span>Crimson Hibiscus</span><span class="text-amber-dark">✦</span>
+      <span>Virgin Black Seed</span><span class="text-amber-dark">✦</span>
+      <span>Golden Fenugreek</span><span class="text-amber-dark">✦</span>
+      <span>Moringa Kernel</span><span class="text-amber-dark">✦</span>
+      <span>Vetiver Root</span><span class="text-amber-dark">✦</span>
+    </div>
+  </div>
+
+  <!-- EDITORIAL RESULTS & HAIR PORTRAIT -->
+  <section class="mx-auto max-w-7xl px-6 py-20 lg:py-28">
+    <div class="grid grid-cols-1 items-center gap-12 lg:grid-cols-12">
+      <!-- Image -->
+      <div class="lg:col-span-6 reveal">
+        <div class="relative overflow-hidden rounded-[2rem] shadow-velvet">
+          <img
+            src="assets/images/model-hair.jpg"
+            alt="Woman with luminous thick glossy healthy hair using Herb Velvet Hair Oil"
+            class="h-[500px] sm:h-[580px] w-full object-cover"
+          />
+          <div class="absolute top-6 left-6 rounded-full bg-ivory-50/90 backdrop-blur-md px-4 py-2 text-[11px] font-bold uppercase tracking-[0.18em] text-velvet-900 shadow">
+            90-Day Velvet Transformation
+          </div>
+        </div>
+      </div>
+
+      <!-- Results Copy -->
+      <div class="lg:col-span-6 space-y-7 reveal reveal-delay-1">
+        <p class="text-xs font-bold uppercase tracking-[0.24em] text-amber-dark">Visible Botanical Efficacy</p>
+        <h2 class="font-serif text-4xl sm:text-5xl font-semibold leading-tight text-velvet-900">
+          Weightless Nourishment.<br />Unmistakable <span class="italic text-velvet-700">Velvet Glow.</span>
+        </h2>
+        <p class="text-base leading-relaxed text-ink-700">
+          Conventional hair oils coat your strands in heavy synthetic silicones that trap buildup. Herb Velvet penetrates the hair cortex with cold-pressed fatty acids and active phytonutrients, reviving brittle ends while keeping hair airy, bouncy, and luminous.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
+          <div class="rounded-2xl border border-ivory-300 bg-ivory-50 p-5">
+            <p class="font-serif text-4xl font-semibold text-velvet-900">94%</p>
+            <p class="mt-2 text-xs leading-relaxed text-ink-700">Noticed visibly less shedding in the shower after 4 weeks.</p>
+          </div>
+          <div class="rounded-2xl border border-ivory-300 bg-ivory-50 p-5">
+            <p class="font-serif text-4xl font-semibold text-velvet-900">97%</p>
+            <p class="mt-2 text-xs leading-relaxed text-ink-700">Reported silkier ends and smoother detangling from first use.</p>
+          </div>
+          <div class="rounded-2xl border border-ivory-300 bg-ivory-50 p-5">
+            <p class="font-serif text-4xl font-semibold text-velvet-900">91%</p>
+            <p class="mt-2 text-xs leading-relaxed text-ink-700">Saw calmer, flake-free scalps with balanced natural moisture.</p>
+          </div>
+        </div>
+
+        <div class="pt-2">
+          <a href="story.html" class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-velvet-900 border-b-2 border-amber-gold pb-1 transition hover:text-amber-dark">
+            Read Our Craft &amp; Philosophy
+            <span>→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED COLLECTION PREVIEW -->
+  <section class="bg-ivory-200/70 py-20 lg:py-24 border-y border-ivory-300">
+    <div class="mx-auto max-w-7xl px-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-12 reveal">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-[0.24em] text-amber-dark">The Apothecary Shelf</p>
+          <h2 class="mt-2 font-serif text-4xl sm:text-5xl font-semibold text-velvet-900">Signature Elixirs</h2>
+        </div>
+        <a href="shop.html" class="inline-flex items-center gap-2 rounded-full bg-velvet-900 px-6 py-3 text-xs font-bold uppercase tracking-[0.16em] text-ivory-100 transition hover:bg-velvet-800">
+          View Full Collection →
+        </a>
+      </div>
+
+      <div id="home-featured-grid" class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Populated dynamically from js/products.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE BOTANICAL SPOTLIGHT -->
+  <section class="mx-auto max-w-7xl px-6 py-20 lg:py-28">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-6 space-y-6 reveal">
+        <p class="text-xs font-bold uppercase tracking-[0.24em] text-amber-dark">Cold-Infused Potency</p>
+        <h2 class="font-serif text-4xl sm:text-5xl font-semibold text-velvet-900">
+          Every Drop Holds 21 Living Botanicals
+        </h2>
+        <p class="text-base text-ink-700 leading-relaxed">
+          We never boil or bleach our oils. Whole roots, seeds, and blossoms macerate in small brass-lined vessels for 72 unhurried hours so delicate vitamins and antioxidants stay intact.
+        </p>
+
+        <!-- Herb Selector Buttons -->
+        <div id="home-herb-pills" class="flex flex-wrap gap-2.5 pt-1"></div>
+
+        <!-- Active Herb Info Card -->
+        <div id="home-herb-card" class="rounded-3xl border border-ivory-300 bg-white p-6 shadow-sm transition-all">
+          <!-- Populated by inline script -->
+        </div>
+
+        <a href="ingredients.html" class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-velvet-900 border-b-2 border-amber-gold pb-1 hover:text-amber-dark transition">
+          Explore Full Botanical Glossary →
+        </a>
+      </div>
+
+      <div class="lg:col-span-6 reveal reveal-delay-1">
+        <div class="relative overflow-hidden rounded-[2rem] shadow-velvet">
+          <img
+            src="assets/images/ingredients-flatlay.jpg"
+            alt="Botanical flatlay of rosemary, cloves, fenugreek, amla, hibiscus, and golden infused oil"
+            class="h-[460px] sm:h-[540px] w-full object-cover"
+          />
+          <div class="absolute bottom-5 left-5 rounded-2xl bg-velvet-900/90 px-5 py-3 text-ivory-100 backdrop-blur-md border border-amber-gold/30">
+            <p class="text-[10px] uppercase tracking-[0.2em] text-amber-light">Zero Fillers</p>
+            <p class="font-serif text-lg">100% Pure Plant Lipids &amp; Herbs</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- THE 3-STEP VELVET RITUAL -->
+  <section class="bg-velvet-900 text-ivory-100 py-20 lg:py-28 relative overflow-hidden velvet-grain">
+    <div class="relative z-10 mx-auto max-w-7xl px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-5 reveal">
+        <div class="overflow-hidden rounded-[2rem] border border-amber-gold/30 shadow-velvet">
+          <img
+            src="assets/images/oil-ritual.jpg"
+            alt="Dropper releasing golden Herb Velvet Hair Oil onto fingertips"
+            class="h-[460px] w-full object-cover"
+          />
+        </div>
+      </div>
+
+      <div class="lg:col-span-7 space-y-8 reveal reveal-delay-1">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-[0.24em] text-amber-light">Sacred Weekly Practice</p>
+          <h2 class="mt-2 font-serif text-4xl sm:text-5xl font-semibold text-ivory-50">The 10-Minute Velvet Ritual</h2>
+        </div>
+
+        <div class="space-y-4">
+          <div class="rounded-2xl border border-white/15 bg-velvet-800/70 p-5 flex gap-5 items-start">
+            <span class="font-serif text-3xl font-semibold text-amber-light">01</span>
+            <div>
+              <h3 class="font-serif text-2xl text-ivory-50">Warm &amp; Awaken</h3>
+              <p class="mt-1 text-sm text-ivory-200/80">Dispense 4–6 golden drops into your palms and rub gently to warm the aromatic rosemary and vetiver notes.</p>
+            </div>
+          </div>
+
+          <div class="rounded-2xl border border-white/15 bg-velvet-800/70 p-5 flex gap-5 items-start">
+            <span class="font-serif text-3xl font-semibold text-amber-light">02</span>
+            <div>
+              <h3 class="font-serif text-2xl text-ivory-50">Root Massage</h3>
+              <p class="mt-1 text-sm text-ivory-200/80">Part hair in sections and massage into the scalp using slow circular fingertips or our Neem Wood Comb for 5 minutes.</p>
+            </div>
+          </div>
+
+          <div class="rounded-2xl border border-white/15 bg-velvet-800/70 p-5 flex gap-5 items-start">
+            <span class="font-serif text-3xl font-semibold text-amber-light">03</span>
+            <div>
+              <h3 class="font-serif text-2xl text-ivory-50">Rest &amp; Reveal</h3>
+              <p class="mt-1 text-sm text-ivory-200/80">Leave on for 2 hours or overnight under a silk wrap before cleansing. Enjoy weightless mirror shine all week.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap gap-4 pt-2">
+          <a href="ritual.html" class="btn-gold rounded-full px-7 py-3.5 text-xs font-bold uppercase tracking-[0.16em]">
+            Full Ritual Guide
+          </a>
+          <a href="ritual.html#hair-quiz" class="rounded-full border border-ivory-200/30 px-7 py-3.5 text-xs font-semibold uppercase tracking-[0.16em] text-ivory-100 transition hover:border-amber-gold hover:text-amber-light">
+            Take Hair Type Quiz
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CUSTOMER TESTIMONIALS -->
+  <section class="mx-auto max-w-7xl px-6 py-20 lg:py-24">
+    <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+      <p class="text-xs font-bold uppercase tracking-[0.24em] text-amber-dark">Velvet Community</p>
+      <h2 class="mt-2 font-serif text-4xl sm:text-5xl font-semibold text-velvet-900">Loved Across Every Texture</h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+      <article class="rounded-3xl border border-ivory-300 bg-white p-7 shadow-sm reveal">
+        <div class="flex text-amber-gold text-sm tracking-widest">★★★★★</div>
+        <p class="mt-4 font-serif text-xl italic text-velvet-900 leading-relaxed">
+          “Within six weeks my hairline baby hairs filled in noticeably, and my hair feels like spun silk without feeling weighed down.”
+        </p>
+        <div class="mt-6 pt-4 border-t border-ivory-200 flex items-center justify-between text-xs">
+          <span class="font-bold text-velvet-900">Nethmi S.</span>
+          <span class="text-ink-500">Thick Wavy Hair • Verified</span>
+        </div>
+      </article>
+
+      <article class="rounded-3xl border border-ivory-300 bg-white p-7 shadow-sm reveal reveal-delay-1">
+        <div class="flex text-amber-gold text-sm tracking-widest">★★★★★</div>
+        <p class="mt-4 font-serif text-xl italic text-velvet-900 leading-relaxed">
+          “The scent alone feels like a luxury spa — warm rosemary and soft earth. Two drops on my damp ends completely erased my frizz.”
+        </p>
+        <div class="mt-6 pt-4 border-t border-ivory-200 flex items-center justify-between text-xs">
+          <span class="font-bold text-velvet-900">Amara K.</span>
+          <span class="text-ink-500">3B Curls • Verified</span>
+        </div>
+      </article>
+
+      <article class="rounded-3xl border border-ivory-300 bg-white p-7 shadow-sm reveal reveal-delay-2">
+        <div class="flex text-amber-gold text-sm tracking-widest">★★★★★</div>
+        <p class="mt-4 font-serif text-xl italic text-velvet-900 leading-relaxed">
+          “I paired the Signature Elixir with the Neem Wood Comb. My scalp tension is gone and my brush has half the hair fall it used to.”
+        </p>
+        <div class="mt-6 pt-4 border-t border-ivory-200 flex items-center justify-between text-xs">
+          <span class="font-bold text-velvet-900">Dilani R.</span>
+          <span class="text-ink-500">Fine Straight Hair • Verified</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-velvet-950 text-ivory-200 border-t border-amber-gold/25">
+    <div class="mx-auto max-w-7xl px-6 py-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
+      <div class="lg:col-span-4 space-y-4">
+        <div class="flex items-center gap-3">
+          <span class="flex h-10 w-10 items-center justify-center rounded-full border border-amber-gold/50 bg-velvet-900 font-serif text-xl text-amber-gold">HV</span>
+          <div>
+            <p class="font-serif text-xl font-semibold tracking-[0.14em] text-ivory-50">HERB VELVET</p>
+            <p class="text-[9px] uppercase tracking-[0.3em] text-amber-light">Botanical Hair Oil</p>
+          </div>
+        </div>
+        <p class="text-sm leading-relaxed text-ivory-200/75 max-w-xs">
+          Handcrafted small-batch herbal hair elixirs uniting sacred Ayurvedic botanicals with effortless modern luxury.
+        </p>
+      </div>
+
+      <div class="lg:col-span-2 space-y-3">
+        <h4 class="text-xs font-bold uppercase tracking-[0.2em] text-amber-light">Explore</h4>
+        <ul class="space-y-2 text-sm text-ivory-200/80">
+          <li><a href="shop.html" class="hover:text-amber-light transition">Shop Elixirs</a></li>
+          <li><a href="ingredients.html" class="hover:text-amber-light transition">21 Botanicals</a></li>
+          <li><a href="ritual.html" class="hover:text-amber-light transition">The Velvet Ritual</a></li>
+          <li><a href="story.html" class="hover:text-amber-light transition">Our Heritage</a></li>
+        </ul>
+      </div>
+
+      <div class="lg:col-span-2 space-y-3">
+        <h4 class="text-xs font-bold uppercase tracking-[0.2em] text-amber-light">Care</h4>
+        <ul class="space-y-2 text-sm text-ivory-200/80">
+          <li><a href="ritual.html#hair-quiz" class="hover:text-amber-light transition">Hair Type Quiz</a></li>
+          <li><a href="ritual.html#faq" class="hover:text-amber-light transition">Ritual FAQ</a></li>
+          <li><a href="contact.html" class="hover:text-amber-light transition">Stockists</a></li>
+          <li><a href="contact.html" class="hover:text-amber-light transition">Wholesale</a></li>
+        </ul>
+      </div>
+
+      <div class="lg:col-span-4 space-y-4">
+        <h4 class="text-xs font-bold uppercase tracking-[0.2em] text-amber-light">Join The Velvet Circle</h4>
+        <p class="text-sm text-ivory-200/75">Receive seasonal apothecary notes and 15% off your first ritual bottle.</p>
+        <form data-newsletter-form class="flex gap-2">
+          <input type="email" required placeholder="Your email address" class="w-full rounded-full border border-white/15 bg-velvet-900 px-4 py-3 text-xs text-ivory-100 placeholder-ivory-200/40 focus:border-amber-gold focus:outline-none" />
+          <button type="submit" class="btn-gold rounded-full px-5 py-3 text-xs font-bold uppercase tracking-wider flex-shrink-0">
+            Join
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <div class="border-t border-white/10 py-6 px-6 text-center text-xs text-ivory-200/55">
+      © 2026 HERB VELVET HAIR OIL. Crafted with Pure Botanicals. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    // Render Top 3 Featured Products on Home Page
+    (function () {
+      const grid = document.getElementById('home-featured-grid');
+      const featuredIds = ['hv-signature-100', 'hv-scalp-serum-50', 'hv-complete-ritual-set'];
+      const items = (window.HERB_VELVET_PRODUCTS || []).filter((p) => featuredIds.includes(p.id));
+
+      if (grid && items.length) {
+        grid.innerHTML = items
+          .map(
+            (p) => `
+          <div class="product-card group flex flex-col overflow-hidden rounded-[2rem] border border-ivory-300 bg-white shadow-sm transition hover:shadow-velvet">
+            <div class="relative overflow-hidden bg-ivory-200">
+              <img src="${p.image}" alt="${p.name}" class="product-card-img h-72 w-full object-cover" />
+              <span class="absolute top-4 left-4 rounded-full bg-velvet-900/90 px-3.5 py-1 text-[10px] font-bold uppercase tracking-[0.18em] text-amber-light">
+                ${p.badge}
+              </span>
+            </div>
+            <div class="flex flex-1 flex-col justify-between p-6">
+              <div>
+                <div class="flex items-center justify-between text-xs text-ink-500">
+                  <span>★ ${p.rating} (${p.reviews})</span>
+                  <span class="font-semibold text-velvet-800">${p.compareAt ? `<s class="text-ink-500 mr-1">$${p.compareAt}</s>` : ''}$${p.price}</span>
+                </div>
+                <h3 class="mt-2 font-serif text-2xl font-semibold text-velvet-900">${p.name}</h3>
+                <p class="mt-1 text-xs text-ink-500">${p.subtitle}</p>
+                <p class="mt-3 text-sm leading-relaxed text-ink-700">${p.description}</p>
+              </div>
+              <div class="mt-6 flex items-center gap-3">
+                <button onclick="addToCart('${p.id}')" class="btn-gold flex-1 rounded-full py-3 text-xs font-bold uppercase tracking-[0.15em]">
+                  Add to Bag
+                </button>
+                <a href="shop.html" class="rounded-full border border-ivory-300 px-4 py-3 text-xs font-semibold text-velvet-900 hover:border-velvet-900 transition">
+                  Details
+                </a>
+              </div>
+            </div>
+          </div>
+        `
+          )
+          .join('');
+      }
+
+      // Interactive Herb Spotlight on Home Page
+      const herbs = window.HERB_VELVET_INGREDIENTS || [];
+      const pillsEl = document.getElementById('home-herb-pills');
+      const cardEl = document.getElementById('home-herb-card');
+
+      function renderHerbCard(id) {
+        const herb = herbs.find((h) => h.id === id) || herbs[0];
+        if (!herb || !cardEl) return;
+
+        pillsEl.querySelectorAll('button').forEach((btn) => {
+          const active = btn.dataset.herb === herb.id;
+          btn.className = active
+            ? 'rounded-full bg-velvet-900 px-4 py-2 text-xs font-semibold text-amber-light transition shadow'
+            : 'rounded-full border border-ivory-300 bg-white px-4 py-2 text-xs font-medium text-ink-700 hover:border-velvet-900 transition';
+        });
+
+        cardEl.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="text-[11px] font-bold uppercase tracking-[0.2em] text-amber-dark">${herb.tagline}</span>
+            <span class="text-xs italic text-ink-500">${herb.botanical}</span>
+          </div>
+          <h3 class="mt-2 font-serif text-2xl font-semibold text-velvet-900">${herb.name}</h3>
+          <p class="mt-2 text-sm leading-relaxed text-ink-700">${herb.description}</p>
+          <div class="mt-4 flex flex-wrap gap-2">
+            ${herb.nutrients.map((n) => `<span class="rounded-full bg-ivory-200 px-3 py-1 text-[11px] font-medium text-velvet-900">${n}</span>`).join('')}
+          </div>
+        `;
+      }
+
+      if (pillsEl && herbs.length) {
+        pillsEl.innerHTML = herbs
+          .map((h) => `<button data-herb="${h.id}">${h.name}</button>`)
+          .join('');
+        pillsEl.addEventListener('click', (e) => {
+          const btn = e.target.closest('button[data-herb]');
+          if (btn) renderHerbCard(btn.dataset.herb);
+        });
+        renderHerbCard(herbs[0].id);
+      }
+    })();
+  </script>
+</body>
+</html>
